@@ -1,0 +1,30 @@
+{
+  "name": "t144-btc-eth-analysis",
+  "version": "0.1.0",
+  "description": "T-144 multi-asset 4H market sentinel for BTC and ETH using Binance public OHLCV data.",
+  "type": "commonjs",
+  "bin": {
+    "t144-data": "./scripts/t144_data.js"
+  },
+  "scripts": {
+    "check": "node --check scripts/t144_data.js",
+    "sample:btc": "node scripts/t144_data.js BTC/USDT",
+    "sample:eth": "node scripts/t144_data.js ETH/USDT"
+  },
+  "keywords": [
+    "codex-skill",
+    "openclaw-skill",
+    "crypto",
+    "btc",
+    "eth",
+    "technical-analysis"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ccxt": "^4.5.43",
+    "technicalindicators": "^3.1.0"
+  }
+}
